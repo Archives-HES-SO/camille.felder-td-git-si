@@ -1,15 +1,15 @@
-Welcome on SI-I TP1
+Welcome on SI-I TD1
 ===================
 
 If you are a student at the HEIA-FR and you follow the SI-I course, you have come to the right place !
 
-This is a tiny tutorial explaining how to make a pull request on a Github repo. Just follow the steps and feel free to ask any questions you have to the handsome guy standing in front of the classroom.
+This is a tiny tutorial explaining how to make a pull request on a Gitlab repo. Just follow the steps and feel free to ask any questions you have to the handsome guy standing in front of the classroom.
 
 
 Tutorial
 --------
 
-First you need to install [Git](https://git-scm.com/) on your computer and to create a Github account.
+First you need to install [Git](https://git-scm.com/) on your computer, to log in to your [Gitlab account](https://gitlab.forge.hefr.ch/) and to access this project (https://gitlab.forge.hefr.ch/robin.cherix/td-git-si).
 
 Then from here, you have to fork this repo. Just click on the top right "Fork" button. This will create a copy of the repo in your account.
 
@@ -17,9 +17,9 @@ Then from here, you have to fork this repo. Just click on the top right "Fork" b
 
 Clone the repo in your local machine by typing the following command : 
 
-    git clone https://github.com/[your username here]/si-2019-tp1.git
+    git clone https://gitlab.forge.hefr.ch/[your username]/td-git-si.git
 
-The command will create a folder containing the files. Enter this folder (eg. `cd si-2019-tp1`).
+The command will create a folder containing the files. Enter this folder (eg. `cd td-git-si`).
 
 You can see that the repo contains two branches. The branch "master" and the branch "develop". All the changes must be done on the second one ! So first go to the branch "develop" :
 
@@ -33,21 +33,21 @@ Now let's assume you want to make some changes on the project (eg. correcting so
 
 That command creates a branch and moves the HEAD to it. You can do it in two commands too if you prefer: `git branch new-feature` and `git checkout new-feature`.
 
-It's time to code ! Make some changes on a file, add a new one or do whatever you want (like correcting this eerroorr). Then commit your changes and push them to Github.
+It's time to code ! Make some changes on a file, add a new one or do whatever you want (like correcting this eerroorr). Then commit your changes and push them to Gitlab.
 
     git add .
     git commit -m "The commit that will change the world forever."
     git push origin new-feature
 
-The last command will upload your commit to Github, creating a branch "new-feature" at the same time.
+The last command will upload your commit to Gitlab, creating a branch "new-feature" at the same time.
 
-The last thing to do is to create the Pull Request (or PR) on the original repo. The goal is that your modifications will be live in the original code. This step will be done on Github interface directly. Go to the your fork, it's called the *origin* (while the original repository is called the *upstream*).
+The last thing to do is to create the Merge Request (or MR) on the original repo. The goal is that your modifications will be live in the original code. This step will be done on Gitlab interface directly. Go to the your fork, it's called the *origin* (while the original repository is called the *upstream*).
 
-![The PR interface](img/pr.png)
+![The MR interface](img/mr.png)
 
-Then go to the "Pull requests" tab, click on the "New pull request" green button. You'll reach a comparing changes interface where you have to select the correct branches. Remember you want to send your "new-feature" branch to the "develop" branch of the upstream. When it's ok, click on "Create pull request". Fill in the title of your PR and explain what you did in the comment section. Validate. Aaaand it's done !
+Then go to the "Merge Requests" tab, click on the "New merge request" green button. You'll reach a comparing changes interface where you have to select the correct branches. Remember you want to send your "new-feature" branch to the "develop" branch of the upstream. When it's ok, click on "Create pull request". Fill in the title of your PR and explain what you did in the comment section. Validate. Aaaand it's done !
 
-**Congratulations, you've just created your first PR !**
+**Congratulations, you've just created your first MR !**
 
 
 ------
