@@ -57,11 +57,15 @@ Then go to the "Merge Requests" tab, click on the "New merge request" green butt
 
 Well! That wasn't too bad, was it! 
 
+...
+
 Huh? It was!? 
 
-Time to report issues then! You can find the issues on the left section. There you can add new issues and take part to the ones that are currently opened.
+Time to report issues then! You can find the issues on the left section. There you can add new issues and take part to the ones currently opened.
 
+![The issues interface](img/issues.png)
 
+How would you improve this TD? Be creative!
 
 ------
 
