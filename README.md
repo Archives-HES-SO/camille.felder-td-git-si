@@ -61,11 +61,11 @@ Well! That wasn't too bad, was it!
 
 Huh? It was!? 
 
-Time to report issues then! You can find the issues on the left section. There you can add new issues and take part to the ones currently opened.
+Time to report issues then! You can find the issues on the left section. 
 
 ![The issues interface](img/issues.png)
 
-How would you improve this TD? Be creative!
+Create new issues and take part to the ones currently opened. Be creative!
 
 ------
 
