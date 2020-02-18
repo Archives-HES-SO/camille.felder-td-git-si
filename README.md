@@ -9,7 +9,13 @@ This is a tiny tutorial explaining how to make a pull request on a Gitlab repo. 
 Tutorial
 --------
 
-First you need to install [Git](https://git-scm.com/) on your computer, to log in to your [Gitlab account](https://gitlab.forge.hefr.ch/) and to access this project (https://gitlab.forge.hefr.ch/robin.cherix/td-git-si).
+First you need to install [Git](https://git-scm.com/) if you have a Linux / Mac or [GitForWindows](https://gitforwindows.org/) if you have a Windows and log in to your [Gitlab account](https://gitlab.forge.hefr.ch/) 
+
+Before you dive into this TD, you should add an SSH key to your  account. The SSH protocol provides security and allows you to authenticate to the GitLab remote server without supplying your username or password each time.
+
+To add an SSH key, go to your user settings page (right upper corner) and go to SSH Keys tab.
+
+Once your SSH key is generated and added to your account, you can access this project (https://gitlab.forge.hefr.ch/robin.cherix/td-git-si).
 
 Then from here, you have to fork this repo. Just click on the top right "Fork" button. This will create a copy of the repo in your account.
 
@@ -45,9 +51,16 @@ The last thing to do is to create the Merge Request (or MR) on the original repo
 
 ![The MR interface](img/mr.png)
 
-Then go to the "Merge Requests" tab, click on the "New merge request" green button. You'll reach a comparing changes interface where you have to select the correct branches. Remember you want to send your "new-feature" branch to the "develop" branch of the upstream. When it's ok, click on "Create pull request". Fill in the title of your PR and explain what you did in the comment section. Validate. Aaaand it's done !
+Then go to the "Merge Requests" tab, click on the "New merge request" green button. You'll reach a comparing changes interface where you have to select the correct branches. Remember you want to send your "new-feature" branch to the "develop" branch of the upstream. When it's ok, click on "Submit merge request". Fill in the title of your MR and explain what you did in the comment section. Validate. Aaaand it's done !
 
 **Congratulations, you've just created your first MR !**
+
+Well! That wasn't too bad, was it! 
+
+Huh? It was!? 
+
+Time to report issues then! You can find the issues on the left section. There you can add new issues and take part to the ones that are currently opened.
+
 
 
 ------
@@ -57,12 +70,13 @@ Additional information
 
 ### Markdown
 
-This file you're currently reading is written in [Markdown](https://guides.github.com/features/mastering-markdown), it's a "lightweight and easy-to-use syntax for styling all forms of writing on the GitHub platform". You can use it in the description of PRs, issues and other comment sections. To allow Github to render your Markdown on your repo, simply name your file "README.md".
+This file you're currently reading is written in [Markdown](https://docs.gitlab.com/ee/user/markdown.html), it's a lightweight and easy-to-use syntax for styling all forms of writing on Gitlab and other git platforms. You can use it in the description of MRs, issues and other comment sections. To allow Gitlab to render your Markdown on your repo, simply name your file "README.md".
 
 ### Git
 
 You want more or different explanations on how to use Git ?
 
+- Check out Gitlab trainging [here](https://about.gitlab.com/training/).
 - Github provides learning resources [here](https://help.github.com/categories/bootcamp/).
 - Atlassian provides a comprehensive documentation [here](https://www.atlassian.com/git/tutorials/setting-up-a-repository).
 
