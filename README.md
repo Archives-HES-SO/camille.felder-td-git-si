@@ -55,18 +55,6 @@ Then go to the "Merge Requests" tab, click on the "New merge request" green butt
 
 **Congratulations, you've just created your first MR !**
 
-Well! That wasn't too bad, was it! 
-
-...
-
-Huh? It was!? 
-
-Time to report issues then! You can find the issues on the left section. 
-
-![The issues interface](img/issues.png)
-
-Create new issues and take part to the ones currently opened. Be creative!
-
 ------
 
 Additional information
