@@ -15,7 +15,7 @@ Before you dive into this TD, you should add an SSH key to your  account. The SS
 
 To add an SSH key, go to your user settings page (right upper corner) and go to SSH Keys tab.
 
-Once your SSH key is generated and added to your account, you can access this project (https://gitlab.forge.hefr.ch/robin.cherix/td-git-si).
+Once your SSH key is generated and added to your account, you can start working on this project.
 
 Then from here, you have to fork this repo. Just click on the top right "Fork" button. This will create a copy of the repo in your account.
 
@@ -23,7 +23,7 @@ Then from here, you have to fork this repo. Just click on the top right "Fork" b
 
 Clone the repo in your local machine by typing the following command : 
 
-    git clone https://gitlab.forge.hefr.ch/[your username]/td-git-si.git
+    git clone git@gitlab.forge.hefr.ch:[your username]/td-git-si.git
 
 The command will create a folder containing the files. Enter this folder (eg. `cd td-git-si`).
 
