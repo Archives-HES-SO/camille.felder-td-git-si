@@ -3,7 +3,7 @@ Welcome on SI-I TD1
 
 If you are a student at the HEIA-FR and you follow the SI-I course, you have come to the right place !
 
-This is a tiny tutorial explaining how to make a pull request on a Gitlab repo. Just follow the steps and feel free to ask any questions you have to the handsome guy standing in front of the classroom.
+This is a tiny tutorial explaining how to make a pull request on a Gitlab repo. Just follow the steps and feel free to ask questions.
 
 
 Tutorial
