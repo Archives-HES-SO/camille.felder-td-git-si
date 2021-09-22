@@ -3,7 +3,7 @@ Welcome on SI-I TD1
 
 If you are a student at the HEIA-FR and you follow the SI-I course, you have come to the right place !
 
-This is a tiny tutorial explaining how to make a pull request on a Gitlab repo. Just follow the steps and feel free to ask any questions you have to the handsome guy standing in front of the classroom.
+This is a tiny tutorial explaining how to make a pull request on a Gitlab repo. Just follow the steps and feel free to ask questions.
 
 
 Tutorial
@@ -13,7 +13,7 @@ First you need to install [Git](https://git-scm.com/) if you have a Linux / Mac 
 
 Before you dive into this TD, you should add an SSH key to your  account. The SSH protocol provides security and allows you to authenticate to the GitLab remote server without supplying your username or password each time.
 
-To add an SSH key, go to your user settings page (right upper corner) and go to SSH Keys tab.
+To add an SSH key, go to your preferences page (right upper corner) and go to the SSH Keys section. All instructions on how to generate a key are given there.
 
 Once your SSH key is generated and added to your account, you can start working on this project.
 
